@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <style>
+        body {
+            background-color: rgb(255, 127, 238);
+            }
+
+    </style>
+    <body>
+        <h2>ALL ABOUT ANNA</h2>
+        <script>
+            var student={
+                name: "Anna",
+                hobby : "Sketching",
+                fav_sport : "Basketball",
+                fav_character : "Spiderman"
+            };
+            var fav_colours=["Blue", "Lavender", "Rose gold", "Gold", ] 
+
+            document.write("There is a girl named " + student.name  + ". This page talks about all her favourite things!", "<br>");
+            
+            
+            document.write("She loves " + student.hobby, "<br>"
+             + "Her favourite sport is " + student.fav_sport, "<br>"
+             +"Her favourite character is " + student.fav_character,"<br>"
+            );
+
+            document.write("Her top six favourite colours are " + fav_colours.join(" ^ ")+"...but her actual favourite colour is "+ fav_colours[1] + "<br>");
+
+            fav_colours.pop();
+            document.write("She doesn't really like to choose so whenever she is asked of her favourite colour she mentions " + fav_colours.join(" & "));
+            
+        </script>
+       
+    </body>
+</html>
